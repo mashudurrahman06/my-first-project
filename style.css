@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+  font-style: normal;
+    
+}
+
+/*COMMON CLASSES*/
+
+.container{
+    width: 1320px ;
+    margin: auto;
+}
+.btn{
+    background-color: #30B868;
+    padding: 8px 24px;
+    border-radius: 8px;
+    border: none;
+
+}
+.flex{
+    display: flex;
+}
+
+
+
+
+/*MAIN CLASSES*/
+
+
+header{
+    background: #FFFFFF;
+    width: 100%;
+    
+}
+.navItems{
+    display: flex ; 
+    justify-content: space-between;
+    align-items: center;
+    padding:  16px;
+    
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+   
+}
+.navlinks li a {
+    text-decoration: none;
+    color: #000000;
+}
+.heroSection{
+    background-image: url(./assetes/bannerimg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 87vh;
+    width: 100%;
+    
+}
+.heroContent{
+    align-items: center;
+    justify-content: center;
+    padding-top: 116px;
+    flex-direction: column;
+    gap: 16px;
+
+}
+.openBtn{
+    padding: 8px;
+    border-radius: 32px;
+    gap: 2px;
+    border: none;
+    color: #30B868;
+    font-weight: 500;
+    background-color: #FBFBFB;
+    align-items: center;
+}
+.titleOne{
+    color: #FBFBFB;
+    font-size: 72px;
+    font-weight: 500;
+    text-align: center;
+}
+.titleTwo{
+    color: #30B868;
+    font-size: 84px;
+    font-weight: 500;
+    text-align: center;
+}
+.heroDescription{
+    width: 720px;
+    color: #FBFBFB;
+    text-align: center;
+    font-size: 18px;
+    line-height: 24px;
+
+}
+.herobtn{
+    gap: 24px;
+    padding-top: 16px;
+}
+.btnOne{
+    background: transparent;
+    color: #FBFBFB;
+    border: 1px solid #FBFBFB;
+    border-radius: 8px;
+    padding: 8px 24px;
+    align-items: center;
+}
+.btnColor{
+    color: #FBFBFB;
+}
+.serviceSection{
+    background-color: #FBFBFB;
+    
+}
+.serviceHeading{
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 64px;
+    color: #001931;
+    padding-top: 96px;
+    padding-bottom: 24px;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    padding: 96px 0px 44px 0px;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+.headingTitle{
+    color:#001931;
+    font-size: 48px;
+    font-weight: 700;
+    
+    
+}
+
+.Description{
+    font-size: 14px;
+    color: #627382;
+    line-height: 20px;
+    font-weight: 300;
+    
+}
+.serviceContent{
+    display: flex;
+    gap: 24px;
+    
+}
+.serviceCard{
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    width: 322px;
+    align-items: center;
+    border-radius: 16px;
+    
+}
+.serviceCradImg{
+    padding: 68px 0px 16px;
+    width: 40px;
+    height: 35px;
+    
+
+}
+.serviceName{
+    color: #000000;
+    font-size: 26px;
+    font-weight: 600;
+    line-height:41px ;
+    padding-bottom: 16px;
+    text-align: center;
+    
+}
+.servicepara{
+    color: #627382;
+    font-size: 16px;
+    line-height: 27px;
+    width: 274px;
+    padding:0px 0px 24pxpx 0px ;
+    text-align: center;
+}
+.aboutitem{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+.aboutcontent{
+    gap: 60px;
+    padding-top: 96px;
+}
+.aboutitem h5 {
+    color: #30B868;
+    font-size: 16px;
+    padding-top: 120px;
+}
+.aboutitem h2 {
+    font-size: 48px;
+    font-weight: 600;
+    width: 630px;
+
+}
+.aboutitem p{
+    font-size: 16px;
+    color: #627382;
+    width: 500px;
+}
+.aboutitemsecond{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 16px;
+    padding-top: 32px;
+}
+.aboutitemsecond i {
+    color: #30B868;
+    
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color:#F7F6F2;
+    margin-top: 120px;
+    margin-bottom: 120px;
+    padding: 80px;
+}
+.box h2{
+    font-size: 40px;
+    font-weight: 600;
+}
+.box p {
+    font-size: 16px;
+    color: #627382;
+    width: 630px;
+}
+.footerDesign{
+    background-color: #001931;
+}
+.footercontent{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 120px;
+    padding-bottom: 84px;
+    align-items: center;
+    
+}
+.footeritem h5{
+    color: #FBFBFB;
+}
+.socialLinks{
+    padding-top: 16px;
+    color: #F7F6F2;
+    gap: 16px;
+    
+}
+.boxone{
+    border-top: 1px solid #627382;
+}
+.boxone p{
+    color: #FBFBFB;
+    font-size: 14px;
+    text-align: center;
+    padding: 30px;
+}
